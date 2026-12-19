@@ -2,7 +2,6 @@
 
 {
   environment.systemPackages = with pkgs; [
-    gnomeExtensions.soft-brightness-plus
     gnomeExtensions.dash-to-dock
     gnomeExtensions.tactile
 

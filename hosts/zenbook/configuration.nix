@@ -75,7 +75,6 @@
     gdb
     gnumake
     pkg-config
-    python3
   ];
 
   # Allows VSCode C++ debugging
@@ -99,6 +98,9 @@
     dates = "weekly";
     options = "--delete-older-than 30d";
   };
+
+  # pour les petits malins qui éteignent mon ordinateur en NSI
+  services.logind.settings.Login.HandlePowerKey = "ignore";
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.

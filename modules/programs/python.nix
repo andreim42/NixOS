@@ -13,8 +13,10 @@
 
       # NSI
       tkinter
+      customtkinter
       pygame
       pylint
+      pyside6
     ]))
 
     # NSI
